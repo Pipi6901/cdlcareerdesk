@@ -1,0 +1,13 @@
+order,slug,proposed_primary_query,search_intent,status
+1,driver-review-name-match,verify identity in truck driver reviews,check whether a review concerns the applicant,Pending OpenSEO research
+2,conflicting-driver-records,trucking background check discrepancies,resolve conflicting dates and records,Pending OpenSEO research
+3,driver-screening-consent,CDL driver background check consent,organize permissions for each report,Pending OpenSEO research
+4,mvr-psp-reading-together,MVR vs PSP for hiring truck drivers,interpret two different records together,Pending OpenSEO research
+5,read-psp-inspection-history,how to read a PSP report,interpret inspection details in context,Pending OpenSEO research
+6,previous-employer-no-response,previous trucking employer not responding,document safety history investigation attempts,Pending OpenSEO research
+7,driver-interview-evidence,truck driver interview questions for employers,ask structured job-related questions,Pending OpenSEO research
+8,employment-gaps-timeline,truck driver employment history gaps,clarify an applicant timeline fairly,Pending OpenSEO research
+9,rehire-eligibility-context,truck driver not eligible for rehire,understand a previous employer response,Pending OpenSEO research
+10,recruiter-safety-handoff,truck driver onboarding checklist for carriers,organize recruiting-to-safety handoff,Pending OpenSEO research
+11,orientation-confirmation,truck driver orientation no show,confirm practical orientation arrangements,Pending OpenSEO research
+12,disputed-driver-records,truck driver background check dispute,route an accuracy challenge to the right source,Pending OpenSEO research

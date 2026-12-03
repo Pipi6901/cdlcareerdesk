@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import GuideLibrary from '../../components/GuideLibrary.astro';
+import { getGuides, TOPICS, type Topic, type Guide } from '../../lib/guides';
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return Object.keys(TOPICS).map((topic) => ({ params: { topic }, props: { topic, guides: guides.filter((guide) => guide.data.category === topic) } }));
+}
+interface Props { topic: Topic; guides: Guide[]; }
+const { topic, guides } = Astro.props;
+const info = TOPICS[topic];
+---
+<Base title={info.label} description={info.description}>
+  <section class="page-masthead"><div class="wrap"><nav class="breadcrumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a></nav><p class="eyebrow light">EXPLORE THE TOPIC</p><h1>{info.label}<span>.</span></h1><p>{info.description}</p></div></section>
+  <section class="wrap library-section"><GuideLibrary guides={guides} /></section>
+</Base>

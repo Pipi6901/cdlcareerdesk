@@ -1,0 +1,17 @@
+---
+import { SITE } from '../lib/guides';
+const current = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" href="/" aria-label="CDL Career Desk, home"><span class="brand-mark" aria-hidden="true">C<span></span></span><span>CDL CAREER<span>DESK</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="/guides/" aria-current={current === '/guides/' ? 'page' : undefined}>The guides</a>
+      <a href="/topics/checks/">Driver checks</a>
+      <a href="/topics/records/">Records & reports</a>
+      <a href="/about/">About the desk</a>
+    </nav>
+    <a class="header-cta" href={SITE.reviews} data-cta="cdlscan">Driver reviews <span class="external-label">CDLscan</span></a>
+    <details class="mobile-menu"><summary>Menu<span aria-hidden="true">☰</span></summary><nav aria-label="Mobile navigation"><a href="/guides/">All guides</a><a href="/topics/checks/">Driver checks</a><a href="/topics/records/">Records & reports</a><a href="/topics/interviews/">Better interviews</a><a href="/topics/onboarding/">Hiring workflow</a><a href="/about/">About the desk</a><a href={SITE.reviews}>Driver reviews on CDLscan</a></nav></details>
+  </div>
+</header>

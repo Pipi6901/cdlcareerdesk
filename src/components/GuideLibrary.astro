@@ -1,0 +1,43 @@
+---
+import GuideCard from './GuideCard.astro';
+import { TOPICS, type Guide } from '../lib/guides';
+interface Props { guides: Guide[]; filterable?: boolean; }
+const { guides, filterable = false } = Astro.props;
+---
+<div class="guide-library" data-library>
+  {filterable && <div class="library-controls"><div class="topic-filters" role="group" aria-label="Filter guides by topic"><button class="active" type="button" data-filter="all" aria-pressed="true">All guides</button>{Object.entries(TOPICS).map(([slug, topic]) => <button type="button" data-filter={slug} aria-pressed="false">{topic.short}</button>)}</div><label class="guide-search"><span class="sr-only">Search guides</span><input type="search" placeholder="Search the guides" data-guide-search /></label></div>}
+  {filterable && <p class="library-count" aria-live="polite" data-guide-count>{guides.length} guides</p>}
+  <div class="guide-grid">{guides.map((guide) => <GuideCard guide={guide} />)}</div>
+  <p class="empty-results" hidden data-empty>No guides match that search. Try another phrase or choose All guides.</p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-library]').forEach((library) => {
+    const buttons = [...library.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+    const search = library.querySelector<HTMLInputElement>('[data-guide-search]');
+    const cards = [...library.querySelectorAll<HTMLElement>('[data-category]')];
+    let selected = 'all';
+    const update = () => {
+      const query = (search?.value ?? '').trim().toLowerCase();
+      let count = 0;
+      cards.forEach((card) => {
+        const show = (selected === 'all' || card.dataset.category === selected) && (card.dataset.search ?? '').includes(query);
+        card.hidden = !show;
+        if (show) count++;
+      });
+      const status = library.querySelector('[data-guide-count]');
+      if (status) status.textContent = `${count} ${count === 1 ? 'guide' : 'guides'}`;
+      const empty = library.querySelector<HTMLElement>('[data-empty]');
+      if (empty) empty.hidden = count !== 0;
+    };
+    buttons.forEach((button) => button.addEventListener('click', () => {
+      selected = button.dataset.filter ?? 'all';
+      buttons.forEach((item) => {
+        const active = item === button;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-pressed', String(active));
+      });
+      update();
+    }));
+    search?.addEventListener('input', update);
+  });
+</script>
