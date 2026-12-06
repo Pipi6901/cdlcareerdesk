@@ -1,4 +1,140 @@
+export const ARTICLE_PHOTOS = [
+  {
+    "src": "/images/guide-01-v2.jpg",
+    "title": "Bakersfield, Dashboard Truck Freightliner cascadia at Flying J Travel Plaza.jpg",
+    "author": "Pierre André Leclercq",
+    "source": "https://commons.wikimedia.org/wiki/File:Bakersfield,_Dashboard_Truck_Freightliner_cascadia_at_Flying_J_Travel_Plaza.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "width": 1280,
+    "height": 752,
+    "alt": "The dashboard and steering wheel of a Freightliner Cascadia at a California truck stop"
+  },
+  {
+    "src": "/images/guide-02-v2.jpg",
+    "title": "Container trucks on an American highway.jpg",
+    "author": "futureatlas.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Container_trucks_on_an_American_highway.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1280,
+    "height": 851,
+    "alt": "Container trucks travelling together on an American highway"
+  },
+  {
+    "src": "/images/guide-03-v2.jpg",
+    "title": "2024 Mack Anthem 6x4 tractor (Day Cab) in Light Blue, front right.jpg",
+    "author": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Mack_Anthem_6x4_tractor_(Day_Cab)_in_Light_Blue,_front_right.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1280,
+    "height": 1020,
+    "alt": "A light blue Mack Anthem day cab viewed from the front"
+  },
+  {
+    "src": "/images/guide-04-v2.jpg",
+    "title": "Freightliner Cascadia (39344669894).jpg",
+    "author": "Jason Lawrence from New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Freightliner_Cascadia_(39344669894).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1280,
+    "height": 960,
+    "alt": "A Freightliner Cascadia tractor photographed outdoors"
+  },
+  {
+    "src": "/images/guide-05-v2.jpg",
+    "title": "2024-06-20 11 38 51 View north along Interstate 87 (New York State Thruway) at a \"Text Stop\", parking area and truck inspection station in Saugerties, Ulster County, New York.jpg",
+    "author": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-06-20_11_38_51_View_north_along_Interstate_87_(New_York_State_Thruway)_at_a_%22Text_Stop%22,_parking_area_and_truck_inspection_station_in_Saugerties,_Ulster_County,_New_York.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 960,
+    "alt": "The entrance to a truck inspection and parking area on Interstate 87 in New York"
+  },
+  {
+    "src": "/images/guide-06-v2.jpg",
+    "title": "Volvo trucks, Commerce City, CO dealership.jpg",
+    "author": "Xnatedawgx",
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo_trucks,_Commerce_City,_CO_dealership.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 585,
+    "alt": "Volvo tractors lined up at a dealership in Commerce City, Colorado"
+  },
+  {
+    "src": "/images/guide-07-v2.jpg",
+    "title": "Freightliner Cascadia - Samuel & Son.jpg",
+    "author": "FLGALine1999",
+    "source": "https://commons.wikimedia.org/wiki/File:Freightliner_Cascadia_-_Samuel_%26_Son.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1280,
+    "height": 960,
+    "alt": "A Freightliner Cascadia hauling a red trailer on a divided highway"
+  },
+  {
+    "src": "/images/guide-08-v2.jpg",
+    "title": "2008-07-04 Kenworth truck on I-85 in Durham.jpg",
+    "author": "Ildar Sagdejev (Specious)",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-07-04_Kenworth_truck_on_I-85_in_Durham.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1280,
+    "height": 721,
+    "alt": "A Kenworth tractor-trailer on Interstate 85 in Durham"
+  },
+  {
+    "src": "/images/guide-09-v2.jpg",
+    "title": "Oldland Distributing truck Peterbilt No 286.jpg",
+    "author": "D'oh Boy (Mark Holloway) from Beatty, Nevada, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Oldland_Distributing_truck_Peterbilt_No_286.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1280,
+    "height": 962,
+    "alt": "A Peterbilt tractor in Oldland Distributing livery"
+  },
+  {
+    "src": "/images/guide-10-v2.jpg",
+    "title": "Freightliner eCascadia charging.jpg",
+    "author": "Bill Beers",
+    "source": "https://commons.wikimedia.org/wiki/File:Freightliner_eCascadia_charging.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "width": 1280,
+    "height": 720,
+    "alt": "An electric Freightliner eCascadia connected to a charging station"
+  },
+  {
+    "src": "/images/guide-11-v2.jpg",
+    "title": "NB I-75 Marion Co, FL Rest Area; Freightliner Cascadia Rental-1.jpg",
+    "author": "DanTD",
+    "source": "https://commons.wikimedia.org/wiki/File:NB_I-75_Marion_Co,_FL_Rest_Area;_Freightliner_Cascadia_Rental-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1280,
+    "height": 960,
+    "alt": "A Freightliner Cascadia at an Interstate 75 rest area in Florida"
+  },
+  {
+    "src": "/images/guide-12-v2.jpg",
+    "title": "Red 2012 Peterbilt 389 on W Lone Mountain Rd.jpg",
+    "author": "Noah Wulf",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_2012_Peterbilt_389_on_W_Lone_Mountain_Rd.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 1280,
+    "height": 853,
+    "alt": "A red Peterbilt 389 on West Lone Mountain Road"
+  }
+] as const;
+
 export const PHOTOS = [
+  ...ARTICLE_PHOTOS,
   {
     "title": "Weigh station at Interstate 95 (I-95) - panoramio.jpg",
     "author": "qwesy qwesy",

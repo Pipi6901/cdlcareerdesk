@@ -1,3 +1,4 @@
+import { ARTICLE_PHOTOS } from './photos';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Guide = CollectionEntry<'guides'>;
@@ -27,21 +28,7 @@ export async function getGuides() {
   }
   return guides;
 }
-const guideImages = [
-  ['/images/editorial-2.jpg', 'Electronic logging equipment inside a commercial truck cab'],
-  ['/images/cdl-rules-fmcsa.jpg', 'A weigh station sign beside Interstate 95'],
-  ['/images/getting-your-cdl.jpg', 'An American truck-driving school tractor and trailer'],
-  ['/images/pay-jobs.jpg', 'A semi-truck on a mountain highway'],
-  ['/images/accidents-road-news.jpg', 'Traffic moving through an Interstate 95 work zone'],
-  ['/images/editorial-4.jpg', 'A row of white day-cab tractors'],
-  ['/images/editorial-1.jpg', 'Commercial trucks lined up at a staging area'],
-  ['/images/carrier-news.jpg', 'A commercial truck parked outside a warehouse'],
-  ['/images/editorial-5.jpg', 'A tractor-trailer on an American highway'],
-  ['/images/editorial-3.jpg', 'Commercial tractor trucks parked together'],
-  ['/images/owner-operator.jpg', 'A red tractor and white trailer travelling in Florida'],
-  ['/images/life-on-the-road.jpg', 'Trucks and parked vehicles at a Minnesota truck stop at twilight'],
-] as const;
 export function imageFor(guide: Guide) {
-  const [src, alt] = guideImages[guide.data.order - 1] ?? guideImages[0];
-  return { src, alt };
+  const photo = ARTICLE_PHOTOS[guide.data.order - 1] ?? ARTICLE_PHOTOS[0];
+  return { src: photo.src, alt: photo.alt };
 }
