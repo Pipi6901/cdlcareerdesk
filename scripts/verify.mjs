@@ -2,7 +2,14 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-const site = process.env.SITE_URL || 'https://cdlcareerdesk.com';
+const site = (process.env.SITE_URL || 'https://cdlcareerdesk.com').replace(/\/$/, '');
+const base = new URL(site).pathname.replace(/\/$/, '');
+function localTarget(url, from) {
+  if (base) assert.ok(url.pathname.startsWith(base + '/') || url.pathname === base, `${from}: URL escaped the site base: ${url.href}`);
+  let target = decodeURIComponent(url.pathname.slice(base.length)).replace(/^\//, '');
+  if (!target || target.endsWith('/')) target += 'index.html';
+  assert.ok(existsSync(join('dist', target)), `${from}: missing local resource ${url.href}`);
+}
 const files = [];
 function walk(dir) {
   for (const item of readdirSync(dir, { withFileTypes: true })) {
@@ -30,9 +37,7 @@ for (const file of files) {
     const route = '/' + file.replaceAll('\\', '/').replace(/^dist\//, '').replace(/index\.html$/, '');
     const url = new URL(raw, site + route);
     if (url.origin !== new URL(site).origin) continue;
-    let target = decodeURIComponent(url.pathname).replace(/^\//, '');
-    if (!target || target.endsWith('/')) target += 'index.html';
-    assert.ok(existsSync(join('dist', target)), `${file}: missing local resource ${raw}`);
+    localTarget(url, file);
   }
   if (articles.includes(file)) {
     assert.ok(html.includes('https://cdlscan.com/'), `${file}: CDLscan link missing`);
@@ -41,6 +46,11 @@ for (const file of files) {
   }
 }
 const sitemap = readFileSync('dist/sitemap.xml', 'utf8');
+for (const match of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) localTarget(new URL(match[1]), 'sitemap');
+for (const file of readdirSync('dist/_astro').filter((file) => file.endsWith('.css'))) {
+  const css = readFileSync(join('dist/_astro', file), 'utf8');
+  for (const match of css.matchAll(/url\(['"]?(\/[^'"\s)]+)['"]?\)/g)) localTarget(new URL(match[1], site), file);
+}
 assert.equal((sitemap.match(/<loc>[^<]*\/guides\/[^<]+\//g) || []).length, 12);
 assert.ok(readFileSync('dist/robots.txt', 'utf8').includes(site + '/sitemap.xml'));
 console.log(`Verified ${files.length} pages, 12 guides, 4 topics, page anchors, local links, images, sources and search assets.`);
