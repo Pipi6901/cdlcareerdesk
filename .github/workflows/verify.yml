@@ -20,5 +20,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: node --test scripts/analytics-consent.test.mjs
       - run: npm run build
       - run: node scripts/verify.mjs

@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/typography.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Analytics from '../components/Analytics.astro';
 import { SITE } from '../lib/guides';
 interface Props { title: string; description?: string; image?: string; article?: boolean; jsonLd?: object[]; noindex?: boolean; }
 const { title, description = SITE.description, image = '/images/trucks-equipment.jpg', article = false, jsonLd = [], noindex = false } = Astro.props;
@@ -21,6 +22,7 @@ const organization = { '@context': 'https://schema.org', '@type': 'Organization'
     <meta name="robots" content={noindex || import.meta.env.DEV ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'} />
     <meta name="theme-color" content="#1c2326" />
     <meta name="google-site-verification" content="O00DrM-g6N-hoCxtQlz1YvQO7PHfOywa2c-TZdlrD_w" />
+    <meta name="google-site-verification" content="t5GPhsxVjAH6O2tHwIkwRWFAjDy0o7yp0DEB1eqEvaY" />
     <meta name="msvalidate.01" content="14357C08B4FAFCB9A35A359B16DD2EA2" />
     {canonical && <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
@@ -41,5 +43,6 @@ const organization = { '@context': 'https://schema.org', '@type': 'Organization'
     <Header />
     <main id="main"><slot /></main>
     <Footer />
+    <Analytics measurementId="G-DFHF29R96D" />
   </body>
 </html>
