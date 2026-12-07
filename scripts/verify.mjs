@@ -27,6 +27,11 @@ for (const file of files) {
   const html = readFileSync(file, 'utf8');
   assert.ok(!/lorem ipsum|placeholder\.com|SAMPLE:/i.test(html), `${file}: unfinished copy`);
   assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1, `${file}: one H1`);
+  if (base && !file.endsWith('404.html')) {
+    const primaryRoute = '/' + file.replaceAll('\\', '/').replace(/^dist\//, '').replace(/index\.html$/, '');
+    const canonical = /<link\s+rel="canonical"\s+href="([^"]+)"/.exec(html)?.[1];
+    assert.equal(canonical, 'https://cdlcareerdesk.com' + primaryRoute, `${file}: Pages mirror must identify the primary domain`);
+  }
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
   for (const match of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     const raw = match[1].replaceAll('&amp;', '&');

@@ -21,6 +21,13 @@ function walk(dir) {
       (_, attr, quote, path) => `${attr}=${quote}${prefix(path)}${quote}`);
     text = text.replace(/url\((['"]?)(\/(?!\/)[^'"\s)]+)\1\)/g,
       (_, quote, path) => `url(${quote}${prefix(path)}${quote})`);
+    // Keep the Pages copy navigable while identifying the custom domain as primary.
+    if (file.endsWith('.html')) {
+      const primary = (href) => href.startsWith(destination) ? source + href.slice(destination.length) : href;
+      text = text.replace(/(<link\s+rel="canonical"\s+href=")([^"]+)"/g, (_, before, href) => before + primary(href) + '"');
+      text = text.replace(/(<meta\s+property="og:url"\s+content=")([^"]+)"/g, (_, before, href) => before + primary(href) + '"');
+      text = text.replace(/<script\b[^>]*type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, (script) => script.replaceAll(destination, source));
+    }
     writeFileSync(file, text);
     count++;
   }
