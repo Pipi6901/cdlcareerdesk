@@ -1,10 +1,11 @@
 ---
 import { SITE } from '../lib/guides';
+import Brand from './Brand.astro';
 const current = Astro.url.pathname;
 ---
 <header class="site-header">
   <div class="header-inner wrap">
-    <a class="brand" href="/" aria-label="CDL Career Desk, home"><span class="brand-mark" aria-hidden="true">C<span></span></span><span>CDL CAREER<span>DESK</span></span></a>
+    <Brand />
     <nav class="desktop-nav" aria-label="Main navigation">
       <a href="/guides/" aria-current={current === '/guides/' ? 'page' : undefined}>The guides</a>
       <a href="/topics/checks/">Driver checks</a>

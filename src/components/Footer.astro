@@ -1,12 +1,13 @@
 ---
 import { SITE, TOPICS } from '../lib/guides';
+import Brand from './Brand.astro';
 ---
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div class="footer-brand"><a class="brand" href="/">CDL CAREER<span>DESK</span></a><p>A clearer view of the driver.<br />A better handoff for your team.</p><p class="footer-small">Practical guidance for U.S. carriers and the people at the hiring desk.</p></div>
-    <nav aria-label="Explore the guides"><h2>AT THE DESK</h2><a href="/guides/">All guides</a>{Object.entries(TOPICS).map(([slug, topic]) => <a href={`/topics/${slug}/`}>{topic.label}</a>)}</nav>
-    <nav aria-label="Editorial information"><h2>THE PUBLICATION</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Corrections & contact</a><a href="/photo-credits/">Photography & credits</a><a href="/rss.xml">RSS feed</a></nav>
-    <div><h2>CONTINUE YOUR RESEARCH</h2><a class="footer-resource" href={SITE.reviews}>CDLscan<span>Carrier-submitted driver reviews</span></a><a class="footer-resource" href={SITE.reports}>CDLscan PRO<span>Driver record tools</span></a><p class="footer-small">This publication refers readers to CDLscan products. Reviews are a starting point for verification.</p></div>
+    <div class="footer-brand"><Brand /><p>A clearer view of the driver.<br />A better handoff for your team.</p><p class="footer-small">Practical guidance for U.S. carriers and the people at the hiring desk.</p></div>
+    <nav aria-label="Explore the guides"><h2>At the desk</h2><a href="/guides/">All guides</a>{Object.entries(TOPICS).map(([slug, topic]) => <a href={`/topics/${slug}/`}>{topic.label}</a>)}</nav>
+    <nav aria-label="Editorial information"><h2>The publication</h2><a href="/about/">About us</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Corrections & contact</a><a href="/photo-credits/">Photography & credits</a><a href="/rss.xml">RSS feed</a></nav>
+    <div><h2>Continue your research</h2><a class="footer-resource" href={SITE.reviews}>CDLscan<span>Carrier-submitted driver reviews</span></a><a class="footer-resource" href={SITE.reports}>CDLscan PRO<span>Driver record tools</span></a><p class="footer-small">This publication refers readers to CDLscan products. Reviews are a starting point for verification.</p></div>
   </div>
   <div class="wrap footer-bottom"><span>© {new Date().getUTCFullYear()} CDL Career Desk</span><span>Read the record. Ask the follow-up. Document the next step.</span></div>
 </footer>
