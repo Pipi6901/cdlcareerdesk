@@ -20,7 +20,7 @@ function walk(dir) {
 }
 walk('dist');
 const articles = files.filter((file) => /[\\/]guides[\\/][^\\/]+[\\/]index\.html$/.test(file));
-assert.equal(articles.length, 12, 'Expected twelve complete guide pages');
+assert.equal(articles.length, 14, 'Expected fourteen complete guide pages');
 const topics = files.filter((file) => /[\\/]topics[\\/][^\\/]+[\\/]index\.html$/.test(file));
 assert.equal(topics.length, 4, 'Expected four populated topic pages');
 for (const file of files) {
@@ -56,6 +56,6 @@ for (const file of readdirSync('dist/_astro').filter((file) => file.endsWith('.c
   const css = readFileSync(join('dist/_astro', file), 'utf8');
   for (const match of css.matchAll(/url\(['"]?(\/[^'"\s)]+)['"]?\)/g)) localTarget(new URL(match[1], site), file);
 }
-assert.equal((sitemap.match(/<loc>[^<]*\/guides\/[^<]+\//g) || []).length, 12);
+assert.equal((sitemap.match(/<loc>[^<]*\/guides\/[^<]+\//g) || []).length, 14);
 assert.ok(readFileSync('dist/robots.txt', 'utf8').includes(site + '/sitemap.xml'));
-console.log(`Verified ${files.length} pages, 12 guides, 4 topics, page anchors, local links, images, sources and search assets.`);
+console.log(`Verified ${files.length} pages, 14 guides, 4 topics, page anchors, local links, images, sources and search assets.`);

@@ -1,8 +1,8 @@
 ---
 {
   "slug": "rehire-eligibility-context",
-  "title": "Not Eligible for Rehire Is a Starting Question, Not the Whole Story",
-  "description": "Put a former carrier's rehire label in context by checking what it means, the supporting facts and the applicant's response.",
+  "title": "Driver Rehire Eligibility: Questions to Ask About a Former Carrier's Label",
+  "description": "Ask what a previous carrier means by rehire eligibility, confirm dates and context, and distinguish a company label from an established driving record.",
   "category": "interviews",
   "order": 9,
   "takeaways": [
@@ -19,7 +19,8 @@
       "title": "FTC and EEOC: Background checks and employment decisions",
       "url": "https://www.ftc.gov/business-guidance/resources/background-checks-what-employers-need-know"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
@@ -85,3 +86,7 @@ It can answer the questions within that report's scope. It does not necessarily 
 ### Should I record a label I cannot verify?
 
 Record its source and limits accurately if your lawful process requires retaining it. Do not present it to another reviewer as an established event or repeat it publicly as fact.
+
+## Keep the next step connected
+
+Read the [background-check overview](/guides/truck-driver-background-check-guide/) before treating an employer label as a government record. Keep any factual dispute in the [correction workflow](/guides/disputed-driver-records/).

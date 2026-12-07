@@ -4,7 +4,7 @@ import GuideLibrary from '../../components/GuideLibrary.astro';
 import { getGuides } from '../../lib/guides';
 const guides = await getGuides();
 ---
-<Base title="Practical CDL driver hiring guides" description="Browse twelve sourced guides on driver checks, MVR and PSP records, better interviews and the handoff from recruiting to safety.">
-  <section class="page-masthead"><div class="wrap"><p class="eyebrow light">THE CDL CAREER DESK COLLECTION</p><h1>One question.<br /><span>A clearer next step.</span></h1><p>Find a practical guide for the part of the hiring process on your desk today.</p></div></section>
+<Base title="Practical CDL driver hiring guides" description="Browse sourced CDL hiring guides, qualification-file and onboarding checklists, driver background-check sources and interview questions for employers.">
+  <section class="page-masthead"><div class="wrap"><p class="eyebrow light">THE CDL CAREER DESK COLLECTION</p><h1>CDL hiring guides.<br /><span>A clearer next step.</span></h1><p>Find a practical guide for the part of the hiring process on your desk today.</p></div></section>
   <section class="wrap library-section full-library"><GuideLibrary guides={guides} filterable /></section>
 </Base>

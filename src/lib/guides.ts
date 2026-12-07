@@ -22,13 +22,16 @@ export const minutes = (guide: Guide) => Math.max(1, Math.ceil((guide.body ?? ''
 export async function getGuides() {
   const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
   const slugs = new Set<string>();
+  const orders = new Set<number>();
   for (const guide of guides) {
     if (slugs.has(guide.data.slug)) throw new Error(`Duplicate guide: ${guide.data.slug}`);
     slugs.add(guide.data.slug);
+    if (orders.has(guide.data.order)) throw new Error(`Duplicate guide order: ${guide.data.order}`);
+    orders.add(guide.data.order);
   }
   return guides;
 }
 export function imageFor(guide: Guide) {
   const photo = ARTICLE_PHOTOS[guide.data.order - 1] ?? ARTICLE_PHOTOS[0];
-  return { src: photo.src, alt: photo.alt };
+  return { src: photo.src, alt: photo.alt, width: photo.width, height: photo.height, position: photo.position ?? '50% 50%' };
 }

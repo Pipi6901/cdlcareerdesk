@@ -1,8 +1,8 @@
 ---
 {
   "slug": "driver-interview-evidence",
-  "title": "Driver Interview Questions That Produce Examples, Not Just Yes or No",
-  "description": "Ask CDL applicants about specific work situations, record the evidence fairly, and turn interview notes into useful follow-up questions.",
+  "title": "Truck Driver Interview Questions for Employers: Examples and Follow-Ups",
+  "description": "Use job-related truck driver interview questions, consistent follow-ups and a practical notes template to record examples and assign checks to an owner.",
   "category": "interviews",
   "order": 7,
   "takeaways": [
@@ -19,7 +19,8 @@
       "title": "EEOC: Pre-employment inquiries and disability",
       "url": "https://www.eeoc.gov/pre-employment-inquiries-and-disability"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
@@ -46,6 +47,23 @@ Replace a broad personality question with a request for a concrete example. Thes
 
 A candidate new to commercial driving can describe an equivalent situation in training or another job. Identify that context in the notes. It is different evidence from experience running the exact equipment, but it can still show how someone approaches a problem.
 
+## Ten truck driver interview questions for employers
+
+Choose the prompts that fit the role and use the same core set with applicants for that position. These are original discussion prompts, not a validated qualification test or an automatic scoring rule.
+
+1. **Safety decisions:** Tell me about a time the planned trip could not continue safely. What did you observe, who did you contact, and what happened next?
+2. **Route experience:** Describe a route or delivery entrance you had not used before. How did you establish whether it suited your vehicle and load?
+3. **Dispatch changes:** Walk me through a late change to a load plan. Which details did you confirm before acting?
+4. **Equipment concerns:** Describe a defect or warning you reported. What did you record, and how was the concern resolved?
+5. **Available driving time:** Tell me about an assignment that no longer fit the time available. How did you communicate the problem and next step?
+6. **An unclear maneuver:** Give an example of stopping a backing or positioning maneuver to get better information. What helped you decide how to continue?
+7. **Customer communication:** Describe an arrival problem or changed delivery instruction. Who was authorized to contact the customer, and what did you do?
+8. **Record accuracy:** Tell me about finding an error in a work record. How did you report it and keep track of the correction?
+9. **Unfamiliar equipment:** Describe receiving equipment or a task you had not used before. What instruction or demonstration did you request?
+10. **A handoff:** Walk me through handing an unfinished task to dispatch, maintenance or another driver. How did you confirm who owned the next action?
+
+For each answer, ask for the situation, the applicant's own action and the outcome. A new driver can describe a training example; record that context rather than presenting it as independent operating experience.
+
 ## Follow the answer instead of supplying it
 
 Useful follow-ups include: "What did you do first?", "What did you tell dispatch?" and "What would you do differently?" Ask one question at a time. A long speech about what your best drivers do can accidentally give the candidate the answer you intended to assess.
@@ -61,6 +79,23 @@ Record the situation, the action described, the result, and anything still unver
 Apply consistent standards rather than rewarding a polished speaking style. Distinguish limited detail from a disqualifying record and from a training need. Where an answer raises a factual question, assign a follow-up rather than turning the interview score into a substitute for the record.
 
 The [EEOC explains that pre-offer disability-related questions and medical examinations are generally restricted](https://www.eeoc.gov/pre-employment-inquiries-and-disability). Keep questions about performing job duties separate from the carrier's properly managed medical qualification process. A question about reporting a delay does not need to become a question about diagnoses, medication or family medical history.
+
+## Printable interview notes
+
+Position / account: ____________________ Interview date: ____________________
+
+Interviewer / internal reference: __________________________________________
+
+| Question or capability | Example described by the applicant | Evidence or clarification needed | Follow-up owner |
+| --- | --- | --- | --- |
+| Safety decision | ____________________ | ____________________ | ____________________ |
+| Route or equipment | ____________________ | ____________________ | ____________________ |
+| Communication | ____________________ | ____________________ | ____________________ |
+| Record or handoff | ____________________ | ____________________ | ____________________ |
+
+Record the job-related explanation and its source. Do not enter private applicant information into the publication's public correction tracker. Keep completed interview records in your approved hiring system with appropriate access.
+
+Use the [background-check source guide](/guides/truck-driver-background-check-guide/) for questions that require records, and the [driver qualification file checklist](/guides/driver-qualification-file-checklist/) to organize the applicable qualification work.
 
 ## Put the result into the handoff
 

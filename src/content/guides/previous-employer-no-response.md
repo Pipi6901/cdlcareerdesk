@@ -1,7 +1,7 @@
 ---
 slug: "previous-employer-no-response"
-title: "A Previous Carrier Hasn't Replied. Document the Investigation, Not Just the Email"
-description: "Keep a defensible previous-employer investigation when a carrier is slow to reply: verify the destination, record follow-up and preserve the actual outcome."
+title: "Truck Driver Employment Verification: When a Previous Carrier Does Not Reply"
+description: "Document previous-employer requests, verified contact details, follow-up and outcomes when a carrier has not replied to a driver employment investigation."
 category: "records"
 order: 6
 takeaways: ["An unanswered request is an unfinished source, not a negative reference about the applicant.", "Section 391.23 requires documented replies or good-faith efforts within its stated timeframe.", "A log needs the employer, contact dates, methods and information received, not just a sent-email screenshot."]
@@ -72,3 +72,7 @@ There is no universal three-attempt safe harbor in §391.23. Record genuine effo
 ### What if there was no DOT-regulated employment in the preceding three years?
 
 Section 391.23(c)(4) calls for documentation that no investigation was possible in that circumstance, within its required timeframe. Do not invent a previous employer or leave the reason unexplained.
+
+## Keep the next step connected
+
+Record the investigation in the [qualification-file work plan](/guides/driver-qualification-file-checklist/) and send the resulting status through the [onboarding handoff](/guides/recruiter-safety-handoff/).

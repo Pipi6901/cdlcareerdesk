@@ -1,7 +1,7 @@
 ---
 slug: "read-psp-inspection-history"
-title: "Read the Inspection Behind a PSP Flag Before Judging the Applicant"
-description: "Go beyond the count on a PSP report. Read the inspection, distinguish driver and vehicle findings, and check corrections before recording a conclusion."
+title: "How to Read a Driver's PSP Report: Inspections, Dates and Corrections"
+description: "Read the inspection behind a PSP flag, distinguish driver and vehicle findings, and check dates and corrections before recording a hiring conclusion."
 category: "records"
 order: 5
 takeaways: ["PSP is a history record, not an official driver score.", "Read each relevant inspection before turning a count into a hiring conclusion.", "A crash entry does not assign fault, and a pending correction is not a completed correction."]
@@ -70,3 +70,7 @@ No. It describes what the report contains within its coverage. It is not a compl
 ### Should we wait for a DataQs result before recording anything?
 
 You can record the source information and the pending review accurately now. Do not mark the claim resolved or corrected until you have the outcome and understand what it changes.
+
+## Keep the next step connected
+
+For its place among the other checks, read the [background-check source guide](/guides/truck-driver-background-check-guide/) and the [MVR comparison](/guides/mvr-psp-reading-together/).

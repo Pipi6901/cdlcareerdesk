@@ -1,8 +1,8 @@
 ---
 {
   "slug": "disputed-driver-records",
-  "title": "A Driver Challenges a Record. Separate the Dispute From the Hiring Decision",
-  "description": "Handle a disputed driver record by identifying its source, preserving both accounts and using the correct review and notification process.",
+  "title": "Disputed Driver Background Checks: Document, Verify and Correct the Record",
+  "description": "Track a disputed driver record by source, date and status, preserve the applicant explanation, and follow the relevant correction and review process.",
   "category": "onboarding",
   "order": 12,
   "takeaways": [
@@ -23,7 +23,8 @@
       "title": "eCFR: 49 CFR 391.23, driver review and rebuttal rights",
       "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391/subpart-C/section-391.23"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
@@ -90,3 +91,7 @@ This guide does not establish a universal holding period. Follow the applicable 
 ### What should dispatch see while the issue is unresolved?
 
 The operational status and relevant restrictions, rather than the full sensitive report or speculative commentary. The [handoff guide](/guides/recruiter-safety-handoff/) provides a format for assigning the unresolved item to the right reviewer.
+
+## Keep the next step connected
+
+Keep the disputed item connected to its source in the [background-check overview](/guides/truck-driver-background-check-guide/) and communicate its actual review status through the [onboarding handoff](/guides/recruiter-safety-handoff/).

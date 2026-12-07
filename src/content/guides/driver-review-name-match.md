@@ -1,7 +1,7 @@
 ---
 slug: "driver-review-name-match"
-title: "A Driver Review Matches a Name. Check the Identity Before Using It"
-description: "A familiar name is a lead, not proof. Check identifiers, dates and the source before using a carrier-submitted driver review in hiring."
+title: "How to Verify a Driver's Identity When a Review Matches Their Name"
+description: "Match identifiers, dates and sources before relying on a carrier-submitted driver review. A familiar name alone does not establish the applicant is the same person."
 category: "checks"
 order: 1
 takeaways: ["A matching name does not establish that a review concerns your applicant.", "Separate identity, the underlying allegation and its relevance to the job.", "Keep unresolved matches out of decision summaries and follow applicable screening procedures."]
@@ -70,3 +70,7 @@ No. Treat it as separate context. The required investigation has its own scope, 
 ### Should the applicant be rejected while the match is unresolved?
 
 An unresolved name match should not be presented as proof of misconduct. Use your documented, job-related standards and applicable procedures to decide what further verification is needed.
+
+## Keep the next step connected
+
+Use the [background-check overview](/guides/truck-driver-background-check-guide/) to keep carrier-submitted accounts separate from official records and other authorized checks.

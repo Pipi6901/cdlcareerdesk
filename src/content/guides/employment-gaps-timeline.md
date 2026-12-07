@@ -1,8 +1,8 @@
 ---
 {
   "slug": "employment-gaps-timeline",
-  "title": "An Employment Gap Needs a Timeline, Not a Guess",
-  "description": "Clarify a CDL applicant's work-history gap with dates and job-related questions while keeping assumptions out of the hiring record.",
+  "title": "Truck Driver Employment Gaps: Build a Timeline Before Drawing Conclusions",
+  "description": "Clarify dates and activities in a driver employment gap, separate missing information from a contradiction, and keep the applicant explanation in context.",
   "category": "interviews",
   "order": 8,
   "takeaways": [
@@ -23,7 +23,8 @@
       "title": "EEOC: Pre-employment inquiries and disability",
       "url": "https://www.eeoc.gov/pre-employment-inquiries-and-disability"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
@@ -88,3 +89,7 @@ A resume may help the conversation, but the applicable driver application has it
 ### What if the driver will not discuss private details?
 
 Explain the factual information needed, such as dates and employment status, and keep the request focused on it. Refer questions about legally required information, accommodations or medical qualification to the appropriate trained reviewer.
+
+## Keep the next step connected
+
+Pass unresolved dates through the [onboarding handoff](/guides/recruiter-safety-handoff/), and keep the investigation linked to the [background-check sources](/guides/truck-driver-background-check-guide/) used to examine it.

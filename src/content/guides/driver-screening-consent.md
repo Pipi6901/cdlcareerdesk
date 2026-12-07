@@ -1,7 +1,7 @@
 ---
 slug: "driver-screening-consent"
-title: "Driver Consent Is Not One Form: Organize the Permissions for Each Check"
-description: "Build a permissions register for PSP, Clearinghouse and employment consumer reports so a signed application is not mistaken for authority to run every check."
+title: "Truck Driver Screening Consent: Match Each Check to the Right Permission"
+description: "Organize permissions for PSP, Clearinghouse and employment consumer reports so a signed job application is not treated as authority for every driver check."
 category: "checks"
 order: 3
 takeaways: ["PSP and Clearinghouse have their own permission mechanisms.", "A general application signature does not establish that every report is authorized.", "Use a reviewed process for consumer reports, including transportation-specific FCRA provisions."]
@@ -76,3 +76,7 @@ The required mechanism depends on the check. A click in your applicant-tracking 
 ### Can we store the forms in the dispatch chat?
 
 Use a restricted, approved record system. Dispatch generally needs the authorized work status and operational restrictions, not unrestricted copies of personal screening records.
+
+## Keep the next step connected
+
+Keep the permission register linked to the [background-check source guide](/guides/truck-driver-background-check-guide/). Use the [driver qualification file checklist](/guides/driver-qualification-file-checklist/) to organize applicable document tasks without combining restricted records into an open folder.

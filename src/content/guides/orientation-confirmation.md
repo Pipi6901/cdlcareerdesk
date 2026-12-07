@@ -1,8 +1,8 @@
 ---
 {
   "slug": "orientation-confirmation",
-  "title": "Before You Call It a No-Show, Confirm the Orientation Plan",
-  "description": "Confirm time, travel, conditions and contact details before orientation so a missed arrival becomes a documented problem you can resolve.",
+  "title": "Truck Driver Orientation: Confirm the Plan Before Recording a No-Show",
+  "description": "Confirm orientation time, travel, hiring conditions and contact details so a missed arrival is documented accurately and followed up through a clear process.",
   "category": "onboarding",
   "order": 11,
   "takeaways": [
@@ -23,7 +23,8 @@
       "title": "eCFR: 49 CFR 391.23, investigation and inquiries",
       "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391/subpart-C/section-391.23"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
@@ -92,3 +93,7 @@ Use your lawful, job-related policy consistently and review the facts of the eve
 ### Can I publish my internal no-show note as a driver review?
 
 Do not assume an internal status is a complete, publishable account. Check identity, accuracy, context, applicable law and platform rules. A precise private record is not permission to make an unsupported public allegation.
+
+## Keep the next step connected
+
+Use the [onboarding checklist](/guides/recruiter-safety-handoff/) to distinguish travel confirmation from qualification review. The [document checklist](/guides/driver-qualification-file-checklist/) helps identify the tasks still owned by safety.

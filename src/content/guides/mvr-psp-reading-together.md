@@ -1,7 +1,7 @@
 ---
 slug: "mvr-psp-reading-together"
-title: "Read the MVR and PSP Together Without Mixing Up What They Mean"
-description: "Use state driving records and federal crash and inspection history for their different purposes, with clear dates, source labels and follow-up questions."
+title: "PSP vs. MVR: How Carriers Should Read Driver Records Together"
+description: "Compare PSP and MVR reports by source, scope and dates. Use state driving records and federal inspection history for their different purposes."
 category: "records"
 order: 4
 takeaways: ["MVR and PSP draw on different records and are not substitutes.", "PSP lists five years of crashes and three years of inspections, without a driver score.", "Separate historical-record deadlines from checks that must be complete before operation."]
@@ -71,3 +71,7 @@ No. It means the report contains no matching events within its particular data a
 ### Can our team create a hiring score from the reports?
 
 A company can have documented, lawful hiring standards, but it should understand and review any scoring method. Do not describe a company or vendor score as an official PSP score.
+
+## Keep the next step connected
+
+Place both sources within the [background-check overview](/guides/truck-driver-background-check-guide/). Use the [qualification-file checklist](/guides/driver-qualification-file-checklist/) to assign the applicable follow-up rather than treating every driving-related report as interchangeable.

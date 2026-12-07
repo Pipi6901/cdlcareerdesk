@@ -1,7 +1,7 @@
 ---
 slug: "conflicting-driver-records"
-title: "Two Driver Records Disagree. Build a Timeline Before You Decide"
-description: "Different dates or outcomes do not always mean a driver concealed information. Compare sources, event dates and updates before drawing a conclusion."
+title: "Conflicting Driver Background Checks: Compare Sources and Build a Timeline"
+description: "Compare sources, event dates and corrections when driver records disagree. Document what is established and what still needs follow-up before deciding."
 category: "checks"
 order: 2
 takeaways: ["Check whether the records describe the same event and the same person.", "Separate event, report, disposition and retrieval dates.", "Resolve accuracy questions through the source that owns the record."]
@@ -69,3 +69,7 @@ No. It records a request for review. Keep track of the outcome and supporting do
 ### Can we ask the applicant about a discrepancy?
 
 Yes, use a specific, job-related question, consistent standards and the appropriate access and screening procedures. The purpose is to resolve the information, not to pressure the person into accepting an inaccurate summary.
+
+## Keep the next step connected
+
+Use the [background-check source guide](/guides/truck-driver-background-check-guide/) to compare each source by purpose and date before combining its conclusions.

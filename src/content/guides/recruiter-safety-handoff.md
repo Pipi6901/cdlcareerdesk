@@ -1,8 +1,8 @@
 ---
 {
   "slug": "recruiter-safety-handoff",
-  "title": "The Recruiter-to-Safety Handoff: Make Every Open Item Visible",
-  "description": "Use a clear handoff between recruiting and safety so pending checks, verified evidence and dispatch approval never share one vague status.",
+  "title": "Truck Driver Onboarding Checklist: The Recruiter-to-Safety Handoff",
+  "description": "Use an onboarding handoff checklist with source references, review statuses, named owners and next actions so travel confirmation never implies dispatch approval.",
   "category": "onboarding",
   "order": 10,
   "takeaways": [
@@ -31,11 +31,28 @@
       "title": "eCFR: 49 CFR 391.53, investigation history files",
       "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-391/subpart-F/section-391.53"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:04:51Z"
 }
 ---
 
 A driver file should change hands with a list of facts and open items, not a message saying "looks good." Recruiting, safety and dispatch often mean different things by ready. Build a handoff that shows what was requested, what was received, who reviewed it, and which activities are authorized. Name the person responsible for the next step before the candidate moves forward.
+
+## Truck driver onboarding handoff checklist
+
+Use this as a coordination sheet alongside your operation's approved qualification process. A tick means the named task was checked; it does not turn travel arrangements into authorization to drive.
+
+- [ ] Confirm the actual role, operating area and equipment.
+- [ ] Identify the current application version and verify the destination for follow-up.
+- [ ] Match each planned check to the required permission and source.
+- [ ] Record what has been requested, received and reviewed as separate statuses.
+- [ ] Assign each unresolved item to an owner with a next-action date.
+- [ ] Direct authorized reviewers to the controlled records rather than sending private reports to a general chat.
+- [ ] Record any qualification or activity approval separately, with the responsible reviewer.
+- [ ] Confirm orientation time, travel arrangements and the candidate's contact instructions.
+- [ ] Have the receiving team acknowledge ownership of the open work.
+
+For the document-level list, use the [driver qualification file checklist](/guides/driver-qualification-file-checklist/). For the purpose and permissions of each source, read the [background-check overview](/guides/truck-driver-background-check-guide/).
 
 ## Replace one green box with several clear statuses
 

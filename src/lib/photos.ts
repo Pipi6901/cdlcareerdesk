@@ -1,4 +1,5 @@
-export const ARTICLE_PHOTOS = [
+interface ArticlePhoto { src: string; title: string; author: string; source: string; license: string; licenseUrl: string; width: number; height: number; alt: string; position?: string; }
+export const ARTICLE_PHOTOS: readonly ArticlePhoto[] = [
   {
     "src": "/images/guide-01-v2.jpg",
     "title": "Bakersfield, Dashboard Truck Freightliner cascadia at Flying J Travel Plaza.jpg",
@@ -131,6 +132,30 @@ export const ARTICLE_PHOTOS = [
     "height": 853,
     "alt": "A red Peterbilt 389 on West Lone Mountain Road"
   }
+  ,{
+  "src": "/images/driver-qualification-file-checklist.jpg",
+  "title": "XPO Tractor-Trailer.jpg",
+  "author": "Fkbowen",
+  "source": "https://commons.wikimedia.org/wiki/File:XPO_Tractor-Trailer.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "width": 1280,
+  "height": 1038,
+  "alt": "An XPO tractor pulling two trailers at a freight terminal in Dallas",
+  "position": "50% 70%"
+},
+{
+  "src": "/images/truck-driver-background-check-guide.jpg",
+  "title": "Trucks parked in USA.jpg",
+  "author": "Shashidhara halady",
+  "source": "https://commons.wikimedia.org/wiki/File:Trucks_parked_in_USA.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "width": 1280,
+  "height": 763,
+  "alt": "A row of semi-trailer trucks parked at a highway plaza in the United States",
+  "position": "50% 75%"
+}
 ] as const;
 
 export const PHOTOS = [
